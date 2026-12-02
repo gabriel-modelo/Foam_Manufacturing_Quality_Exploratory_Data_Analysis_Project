@@ -171,7 +171,7 @@ The dataset used in the project is synthetic. The relationships uncovered in the
 
 ## Project Takeaways
 
-The project demonstrates an exploratory data analysis workflow combining domain knowledge in manufacturing and quality with SQL querying to gain quick insights about the operations of the foam manufacturing plant. It emphasizes not only the use of SQL code, but more on answering deep manufacturing questions and communicating the evidences clearly.
+The project demonstrates an exploratory data analysis workflow combining domain knowledge in manufacturing and quality with SQL querying and Power BI dashboard development to gain insights about the operations of the foam manufacturing plant. It emphasizes not only the use of SQL and Power BI, but more on answering deep manufacturing questions and communicating the evidences clearly.
 
 
 
